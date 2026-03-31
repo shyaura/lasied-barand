@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapria - Premium Ladies Capri Collection</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Poppins', sans-serif; }
+        :root {
+            --primary: #FF6B9D;
+            --secondary: #FFB3D1;
+            --dark: #2C1B3E;
+            --light: #F8F5FF;
+        }
+        body { background: linear-gradient(135deg, var(--light) 0%, #fff 100%); }
+        
+        .navbar { background: rgba(255,255,255,0.95) !important; backdrop-filter: blur(10px); }
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23FF6B9D" width="1200" height="600"/><rect fill="%23FFB3D1" x="200" y="100" width="800" height="400" rx="50"/></svg>');
+            background-size: cover; height: 100vh; 
+        }
+        .product-card {
+            transition: all 0.3s ease;
+            border: none; box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(255,107,157,0.3);
+        }
+        .btn-primary { 
+            background: var(--primary); border: none; 
+            padding: 12px 30px; border-radius: 50px;
+            font-weight: 500; transition: all 0.3s;
+        }
+        .btn-primary:hover { 
+            background: var(--dark); transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(255,107,157,0.4);
+        }
+        .section-title {
+            font-size: 2.5rem; font-weight: 700; 
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+        }
+        .feature-icon { font-size: 3rem; color: var(--primary); }
+        .social-icons a { color: var(--primary); font-size: 1.5rem; margin: 0 10px; }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top py-3">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-3" href="#">
+            <i class="fas fa-feminine text-danger me-2"></i>Kapria
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#products">Shop</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                <li class="nav-item"><a class="btn btn-primary ms-2" href="#cart">🛒 Cart</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero d-flex align-items-center text-white text-center">
+    <div class="container">
+        <h1 class="display-3 fw-bold mb-4 animate__animated animate__fadeInDown">Kapria</h1>
+        <p class="lead fs-4 mb-5 animate__animated animate__fadeInUp">Premium Ladies Capri Collection<br>
+        <small class="text-white-50">Comfort • Style • Elegance</small></p>
+        <a href="#products" class="btn btn-primary btn-lg animate__animated animate__pulse animate__infinite">
+            <i class="fas fa-shopping-bag me-2"></i>Shop Now
+        </a>
+    </div>
+</section>
+
+<!-- Products Section -->
+<section id="products" class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Our Collection</h2>
+            <p class="lead text-muted">Latest Capri Pants for Every Occasion</p>
+        </div>
+        <div class="row g-4">
+            <!-- Product 1 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card product-card h-100">
+                    <img src="https://images.unsplash.com/photo-1578906957676-0d4b7d5d2de6?w=400&h=500&fit=crop" class="card-img-top" alt="Classic Black Capri">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Classic Black Capri</h5>
+                        <p class="text-muted">Slim fit, stretch fabric</p>
+                        <div class="h4 text-danger fw-bold">₹999</div>
+                        <button class="btn btn-primary w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Product 2 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card product-card h-100">
+                    <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=400&h=500&fit=crop" class="card-img-top" alt="Floral Print Capri">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Floral Print</h5>
+                        <p class="text-muted">Lightweight cotton blend</p>
+                        <div class="h4 text-danger fw-bold">₹1,199</div>
+                        <button class="btn btn-primary w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Product 3 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card product-card h-100">
+                    <img src="https://images.unsplash.com/photo-1602293589930-66a00c303e63?w=400&h=500&fit=crop" class="card-img-top" alt="Denim Capri">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Denim Capri</h5>
+                        <p class="text-muted">Stretch denim, trendy fit</p>
+                        <div class="h4 text-danger fw-bold">₹1,499</div>
+                        <button class="btn btn-primary w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Product 4 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card product-card h-100">
+                    <img src="https://images.unsplash.com/photo-1602293815888-4ef9b60dcec8?w=400&h=500&fit=crop" class="card-img-top" alt="White Linen Capri">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">White Linen</h5>
+                        <p class="text-muted">Breathable summer fabric</p>
+                        <div class="h4 text-danger fw-bold">₹1,299</div>
+                        <button class="btn btn-primary w-100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row g-4 text-center">
+            <div class="col-lg-3 col-md-6">
+                <div class="feature-icon mb-3"><i class="fas fa-shipping-fast"></i></div>
+                <h4>Free Shipping</h4>
+                <p>Orders above ₹999</p>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="feature-icon mb-3"><i class="fas fa-undo"></i></div>
+                <h4>Easy Returns</h4>
+                <p>30 days return policy</p>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="feature-icon mb-3"><i class="fas fa-lock"></i></div>
+                <h4>Secure Payment</h4>
+                <p>100% safe transactions</p>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="feature-icon mb-3"><i class="fas fa-headset"></i></div>
+                <h4>24/7 Support</h4>
+                <p>Customer care available</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=400&fit=crop" class="img-fluid rounded-4 shadow" alt="About Kapria">
+            </div>
+            <div class="col-lg-6">
+                <h2 class="section-title mb-4">About Kapria</h2>
+                <p class="lead mb-4">Kapria brings you the perfect blend of comfort and style in every pair of capri pants. Designed for the modern woman who values both fashion and functionality.</p>
+                <div class="row text-center">
+                    <div class="col-4"><div class="h2 text-primary">5000+</div><div>Happy Customers</div></div>
+                    <div class="col-4"><div class="h2 text-primary">100+</div><div>Designs</div></div>
+                    <div class="col-4"><div class="h2 text-primary">2+</div><div>Years</div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-5 bg-dark text-white">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-title mb-4" style="color: white !important;">Get in Touch</h2>
+                <p class="lead mb-5">Ready to upgrade your wardrobe? Contact us today!</p>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="h4 mb-3"><i class="fas fa-phone me-2"></i>Phone</div>
+                        <p>+91 98765 43210</p>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="h4 mb-3"><i class="fas fa-envelope me-2"></i>Email</div>
+                        <p>hello@kapria.com</p>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="h4 mb-3"><i class="fas fa-map-marker-alt me-2"></i>Address</div>
+                        <p>Mumbai, Maharashtra</p>
+                    </div>
+                </div>
+                <div class="social-icons mt-5">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white py-4 mt-5">
+    <div class="container text-center">
+        <p>&copy; 2024 Kapria. All rights reserved. | Made with ❤️ for stylish women</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.js"></script>
+<script>
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+        const navbar = document.querySelector('.navbar');
+        if (window.scrollY > 50) {
+            navbar.style.background = 'rgba(255,255,255,0.98)';
+        } else {
+            navbar.style.background = 'rgba(255,255,255,0.95)';
+        }
+    });
+</script>
+
+</body>
+</html>
